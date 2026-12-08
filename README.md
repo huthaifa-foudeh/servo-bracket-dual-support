@@ -69,3 +69,7 @@ SolidWorks source files are not published.
 ---
 
 **Author:** Huthaifa Foudeh — Mechanical Engineering, Robotics & Autonomous Systems
+
+## License
+
+[CC BY-NC 4.0](LICENSE) - free to share and remix with credit, no commercial use.
